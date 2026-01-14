@@ -1,0 +1,23 @@
+id: victorian-knot-0006
+category: knot
+jewelry_type: ring
+date:
+  year: 1893
+  certainty: medium
+  notes: Style consistent with 1890s, no hallmark
+materials:
+  metals:
+    - metal: gold
+      karat: 18
+  stones: ["sapphire"]
+images:
+  canonical: images/canonical/victorian-knot-0006.webp
+  source_url: https://example.com/victorian-knot-0006
+  credit: Mock Data
+  license: unknown
+origin:
+  region: UK
+maker:
+  marks: ""
+ring_size: "6.5"
+notes: Late Victorian knot design with central sapphire

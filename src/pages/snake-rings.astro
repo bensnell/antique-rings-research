@@ -1,0 +1,24 @@
+---
+import Layout from '../layouts/Layout.astro';
+import TimelineApp from '../components/TimelineApp';
+import { loadRingsByCategory } from '../lib/loadRings';
+
+// Load snake rings at build time
+const rings = loadRingsByCategory('snake');
+---
+
+<Layout
+  title="Snake Rings Timeline - Antique Rings Research"
+  description="Explore Victorian, Georgian, and Edwardian snake rings through an interactive timeline"
+>
+  <div>
+    <div class="mb-6">
+      <h2 class="text-3xl font-bold text-gray-900">Snake Rings</h2>
+      <p class="text-gray-600 mt-2">
+        Snake motifs were popular in Victorian jewelry, often symbolizing eternity and wisdom.
+      </p>
+    </div>
+
+    <TimelineApp rings={rings} category="snake" client:load />
+  </div>
+</Layout>

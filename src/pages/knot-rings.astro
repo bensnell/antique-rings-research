@@ -1,0 +1,24 @@
+---
+import Layout from '../layouts/Layout.astro';
+import TimelineApp from '../components/TimelineApp';
+import { loadRingsByCategory } from '../lib/loadRings';
+
+// Load knot rings at build time
+const rings = loadRingsByCategory('knot');
+---
+
+<Layout
+  title="Knot Rings Timeline - Antique Rings Research"
+  description="Explore Victorian, Georgian, and Edwardian knot rings through an interactive timeline"
+>
+  <div>
+    <div class="mb-6">
+      <h2 class="text-3xl font-bold text-gray-900">Knot Rings</h2>
+      <p class="text-gray-600 mt-2">
+        Knot designs, particularly lover's knots, were symbolic of eternal love and commitment in Victorian jewelry.
+      </p>
+    </div>
+
+    <TimelineApp rings={rings} category="knot" client:load />
+  </div>
+</Layout>

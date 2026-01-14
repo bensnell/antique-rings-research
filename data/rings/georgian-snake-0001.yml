@@ -1,0 +1,29 @@
+id: georgian-snake-0001
+category: snake
+jewelry_type: ring
+
+date:
+  year: 1820
+  certainty: medium
+  notes: "Dated based on construction techniques and style"
+
+materials:
+  metals:
+    - metal: gold
+      karat: 22
+  stones: ["emerald"]
+
+images:
+  canonical: images/canonical/georgian-snake-0001.webp
+  source_url: "https://example.com/ring005"
+  credit: "Museum Collection"
+  license: unknown
+
+origin:
+  region: "UK"
+
+maker:
+  marks: "Indistinct maker's mark"
+
+ring_size: ""
+notes: "Rare Georgian snake ring with emerald eyes"

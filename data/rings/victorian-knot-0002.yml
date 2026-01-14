@@ -1,0 +1,29 @@
+id: victorian-knot-0002
+category: knot
+jewelry_type: ring
+
+date:
+  year: 1880
+  certainty: low
+  notes: "Estimated based on style; no hallmarks or inscriptions"
+
+materials:
+  metals:
+    - metal: gold
+      karat: 18
+  stones: ["diamond"]
+
+images:
+  canonical: images/canonical/victorian-knot-0002.webp
+  source_url: "https://example.com/ring004"
+  credit: "Estate Sale"
+  license: unknown
+
+origin:
+  region: "UK"
+
+maker:
+  marks: ""
+
+ring_size: "N"
+notes: "Double knot design with small diamond accents"

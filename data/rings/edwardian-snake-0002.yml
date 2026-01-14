@@ -1,0 +1,26 @@
+id: edwardian-snake-0002
+category: snake
+jewelry_type: ring
+date:
+  year: 1912
+  certainty: high
+  notes: Dated based on London hallmark
+  evidence:
+    hallmark_assay_office: London
+    hallmark_date_letter: "M"
+    evidence_image: images/evidence/edwardian-snake-0002-hallmark.webp
+materials:
+  metals:
+    - metal: platinum
+  stones: ["diamond", "emerald"]
+images:
+  canonical: images/canonical/edwardian-snake-0002.webp
+  source_url: https://example.com/edwardian-snake-0002
+  credit: Mock Data
+  license: unknown
+origin:
+  region: London
+maker:
+  marks: ""
+ring_size: "6"
+notes: Edwardian platinum serpent with diamond body and emerald eyes

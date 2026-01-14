@@ -1,0 +1,33 @@
+id: victorian-snake-0001
+category: snake
+jewelry_type: ring
+
+date:
+  year: 1872
+  certainty: high
+  notes: Dated based on Birmingham hallmark
+  evidence:
+    hallmark_assay_office: Birmingham
+    hallmark_date_letter: "Y"
+    evidence_image: images/evidence/victorian-snake-0001-hallmark.webp
+
+materials:
+  metals:
+    - metal: gold
+      karat: 18
+  stones: ["garnet"]
+
+images:
+  canonical: images/canonical/victorian-snake-0001.webp
+  source_url: "https://example.com/ring001"
+  credit: "Example Auction House"
+  license: unknown
+
+origin:
+  region: "UK"
+
+maker:
+  marks: ""
+
+ring_size: "M"
+notes: "Beautiful Victorian snake ring with garnet eyes"

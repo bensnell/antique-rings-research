@@ -1,0 +1,32 @@
+id: victorian-knot-0003
+category: knot
+jewelry_type: ring
+
+date:
+  year: 1897
+  certainty: high
+  notes: "Birmingham hallmark clearly visible"
+  evidence:
+    hallmark_assay_office: Birmingham
+    hallmark_date_letter: "w"
+
+materials:
+  metals:
+    - metal: gold
+      karat: 15
+  stones: []
+
+images:
+  canonical: images/canonical/victorian-knot-0003.webp
+  source_url: "https://example.com/ring006"
+  credit: "Antique Dealer"
+  license: unknown
+
+origin:
+  region: "UK"
+
+maker:
+  marks: ""
+
+ring_size: "O"
+notes: "Late Victorian lover's knot ring"

@@ -1,0 +1,33 @@
+id: victorian-knot-0001
+category: knot
+jewelry_type: ring
+
+date:
+  year_candidates: [1846, 1872]
+  certainty: medium
+  notes: "Date letter 'Y' - ambiguous between 1846 and 1872 cycles"
+  evidence:
+    hallmark_assay_office: London
+    hallmark_date_letter: "Y"
+    evidence_image: images/evidence/victorian-knot-0001-hallmark.webp
+
+materials:
+  metals:
+    - metal: gold
+      karat: 15
+  stones: []
+
+images:
+  canonical: images/canonical/victorian-knot-0001.webp
+  source_url: "https://example.com/ring002"
+  credit: "Private Collection"
+  license: unknown
+
+origin:
+  region: "UK"
+
+maker:
+  marks: ""
+
+ring_size: "L"
+notes: "Love knot design typical of Victorian era"

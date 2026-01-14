@@ -1,0 +1,24 @@
+id: georgian-snake-0002
+category: snake
+jewelry_type: ring
+date:
+  year: 1808
+  certainty: medium
+  notes: Early Georgian period, Regency era styling
+materials:
+  metals:
+    - metal: gold
+      karat: 15
+    - metal: silver
+  stones: ["garnet"]
+images:
+  canonical: images/canonical/georgian-snake-0002.webp
+  source_url: https://example.com/georgian-snake-0002
+  credit: Mock Data
+  license: unknown
+origin:
+  region: London
+maker:
+  marks: ""
+ring_size: "7"
+notes: Typical Regency-era design with naturalistic serpent motif, garnet eyes

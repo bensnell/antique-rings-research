@@ -1,0 +1,23 @@
+id: georgian-snake-0003
+category: snake
+jewelry_type: ring
+date:
+  year: 1825
+  certainty: medium
+  notes: Late Georgian, pre-Victorian styling
+materials:
+  metals:
+    - metal: gold
+      karat: 18
+  stones: ["garnet"]
+images:
+  canonical: images/canonical/georgian-snake-0003.webp
+  source_url: https://example.com/georgian-snake-0003
+  credit: Mock Data
+  license: unknown
+origin:
+  region: UK
+maker:
+  marks: ""
+ring_size: "7.5"
+notes: Late Georgian serpent ring with garnet eyes

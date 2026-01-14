@@ -1,0 +1,23 @@
+id: victorian-snake-0005
+category: snake
+jewelry_type: ring
+date:
+  year: 1842
+  certainty: low
+  notes: Early Victorian, attribution uncertain
+materials:
+  metals:
+    - metal: gold
+      karat: 15
+  stones: ["turquoise"]
+images:
+  canonical: images/canonical/victorian-snake-0005.webp
+  source_url: https://example.com/victorian-snake-0005
+  credit: Mock Data
+  license: unknown
+origin:
+  region: Unknown
+maker:
+  marks: ""
+ring_size: unknown
+notes: Simple early Victorian serpent design with turquoise eyes

@@ -1,0 +1,23 @@
+id: victorian-knot-0005
+category: knot
+jewelry_type: ring
+date:
+  year_candidates: [1866, 1891]
+  certainty: medium
+  notes: Hallmark date letter unclear, could be from either period
+materials:
+  metals:
+    - metal: gold
+      karat: 15
+  stones: ["turquoise"]
+images:
+  canonical: images/canonical/victorian-knot-0005.webp
+  source_url: https://example.com/victorian-knot-0005
+  credit: Mock Data
+  license: unknown
+origin:
+  region: UK
+maker:
+  marks: ""
+ring_size: "7"
+notes: Lover's knot with turquoise stones, hallmark partially worn

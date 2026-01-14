@@ -1,0 +1,32 @@
+id: edwardian-snake-0001
+category: snake
+jewelry_type: ring
+
+date:
+  year: 1905
+  certainty: high
+  notes: "Dated by inscription on inner band"
+  evidence:
+    inscription: "M.J. 1905"
+    evidence_image: images/evidence/edwardian-snake-0001-inscription.webp
+
+materials:
+  metals:
+    - metal: gold
+      karat: 9
+  stones: ["ruby"]
+
+images:
+  canonical: images/canonical/edwardian-snake-0001.webp
+  source_url: "https://example.com/ring003"
+  credit: "Heritage Auctions"
+  license: unknown
+
+origin:
+  region: "UK"
+
+maker:
+  marks: ""
+
+ring_size: ""
+notes: "Edwardian snake ring with ruby eyes and inscription"

@@ -1,0 +1,71 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Antique Rings Research - Interactive Timeline">
+  <div class="text-center">
+    <h2 class="text-4xl font-bold text-gray-900 mb-4">
+      Interactive Timeline of Antique Rings
+    </h2>
+    <p class="text-xl text-gray-600 mb-8 max-w-2xl mx-auto">
+      Explore Victorian, Georgian, and Edwardian rings through an interactive,
+      pan-and-zoom timeline. Focus on gold snake and knot designs.
+    </p>
+
+    <div class="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto mt-12">
+      <a
+        href={`${import.meta.env.BASE_URL}/snake-rings/`}
+        class="block p-8 bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow border-2 border-transparent hover:border-amber-500"
+      >
+        <h3 class="text-2xl font-bold text-gray-900 mb-2">Snake Rings</h3>
+        <p class="text-gray-600">
+          Explore the symbolism and craftsmanship of Victorian snake rings,
+          featuring precious metals and gemstone eyes.
+        </p>
+        <div class="mt-4 text-amber-600 font-medium">
+          View Timeline →
+        </div>
+      </a>
+
+      <a
+        href={`${import.meta.env.BASE_URL}/knot-rings/`}
+        class="block p-8 bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow border-2 border-transparent hover:border-amber-500"
+      >
+        <h3 class="text-2xl font-bold text-gray-900 mb-2">Knot Rings</h3>
+        <p class="text-gray-600">
+          Discover the meaning behind lover's knots and intricate knot designs
+          from the Victorian era.
+        </p>
+        <div class="mt-4 text-amber-600 font-medium">
+          View Timeline →
+        </div>
+      </a>
+    </div>
+
+    <div class="mt-16 max-w-3xl mx-auto text-left">
+      <h3 class="text-2xl font-bold text-gray-900 mb-4">How to Use</h3>
+      <ul class="space-y-3 text-gray-700">
+        <li class="flex items-start">
+          <span class="text-amber-600 font-bold mr-2">•</span>
+          <span><strong>Pan:</strong> Use two-finger scroll or drag to move through the timeline</span>
+        </li>
+        <li class="flex items-start">
+          <span class="text-amber-600 font-bold mr-2">•</span>
+          <span><strong>Zoom:</strong> Pinch or use Ctrl+wheel to zoom in and out</span>
+        </li>
+        <li class="flex items-start">
+          <span class="text-amber-600 font-bold mr-2">•</span>
+          <span><strong>Hover:</strong> Hover over a ring to see full details in the sidebar</span>
+        </li>
+        <li class="flex items-start">
+          <span class="text-amber-600 font-bold mr-2">•</span>
+          <span><strong>Click:</strong> Click a ring to open a lightbox with a larger image</span>
+        </li>
+        <li class="flex items-start">
+          <span class="text-amber-600 font-bold mr-2">•</span>
+          <span><strong>Keyboard:</strong> Use arrow keys to navigate, +/- to zoom, Tab to focus rings</span>
+        </li>
+      </ul>
+    </div>
+  </div>
+</Layout>

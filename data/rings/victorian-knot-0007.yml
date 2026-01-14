@@ -1,0 +1,27 @@
+id: victorian-knot-0007
+category: knot
+jewelry_type: ring
+date:
+  year: 1868
+  certainty: high
+  notes: Dated based on Chester hallmark
+  evidence:
+    hallmark_assay_office: Chester
+    hallmark_date_letter: "S"
+    evidence_image: images/evidence/victorian-knot-0007-hallmark.webp
+materials:
+  metals:
+    - metal: gold
+      karat: 18
+  stones: ["amethyst"]
+images:
+  canonical: images/canonical/victorian-knot-0007.webp
+  source_url: https://example.com/victorian-knot-0007
+  credit: Mock Data
+  license: unknown
+origin:
+  region: Chester
+maker:
+  marks: ""
+ring_size: "7.5"
+notes: Mid-Victorian love knot from Chester with amethyst center stone

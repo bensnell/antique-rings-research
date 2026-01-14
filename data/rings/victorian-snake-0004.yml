@@ -1,0 +1,27 @@
+id: victorian-snake-0004
+category: snake
+jewelry_type: ring
+date:
+  year: 1888
+  certainty: high
+  notes: Dated based on inscription
+  evidence:
+    inscription: "E.M. 1888"
+    evidence_image: images/evidence/victorian-snake-0004-inscription.webp
+materials:
+  metals:
+    - metal: gold
+      karat: 18
+    - metal: platinum
+  stones: ["diamond"]
+images:
+  canonical: images/canonical/victorian-snake-0004.webp
+  source_url: https://example.com/victorian-snake-0004
+  credit: Mock Data
+  license: unknown
+origin:
+  region: London
+maker:
+  marks: ""
+ring_size: "8"
+notes: Late Victorian serpent with diamond accents and inscription E.M. 1888

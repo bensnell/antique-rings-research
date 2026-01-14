@@ -1,0 +1,23 @@
+id: victorian-snake-0002
+category: snake
+jewelry_type: ring
+date:
+  year: 1852
+  certainty: medium
+  notes: Early Victorian period, style-based dating
+materials:
+  metals:
+    - metal: gold
+      karat: 18
+  stones: ["emerald", "diamond"]
+images:
+  canonical: images/canonical/victorian-snake-0002.webp
+  source_url: https://example.com/victorian-snake-0002
+  credit: Mock Data
+  license: unknown
+origin:
+  region: UK
+maker:
+  marks: ""
+ring_size: "7.5"
+notes: Elaborate Victorian serpent with emerald eyes and diamond accents

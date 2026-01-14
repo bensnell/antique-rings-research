@@ -1,0 +1,28 @@
+id: victorian-knot-0004
+category: knot
+jewelry_type: ring
+date:
+  year: 1858
+  certainty: high
+  notes: Dated based on London hallmark
+  evidence:
+    hallmark_assay_office: London
+    hallmark_date_letter: "C"
+    evidence_image: images/evidence/victorian-knot-0004-hallmark.webp
+materials:
+  metals:
+    - metal: gold
+      karat: 15
+    - metal: silver
+  stones: ["pearl"]
+images:
+  canonical: images/canonical/victorian-knot-0004.webp
+  source_url: https://example.com/victorian-knot-0004
+  credit: Mock Data
+  license: unknown
+origin:
+  region: London
+maker:
+  marks: ""
+ring_size: "6"
+notes: Mid-Victorian love knot with seed pearl accents

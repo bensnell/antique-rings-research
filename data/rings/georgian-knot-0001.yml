@@ -1,0 +1,27 @@
+id: georgian-knot-0001
+category: knot
+jewelry_type: ring
+date:
+  year: 1835
+  certainty: high
+  notes: Dated based on Birmingham hallmark
+  evidence:
+    hallmark_assay_office: Birmingham
+    hallmark_date_letter: "U"
+    evidence_image: images/evidence/georgian-knot-0001-hallmark.webp
+materials:
+  metals:
+    - metal: gold
+      karat: 18
+  stones: ["diamond"]
+images:
+  canonical: images/canonical/georgian-knot-0001.webp
+  source_url: https://example.com/georgian-knot-0001
+  credit: Mock Data
+  license: unknown
+origin:
+  region: Birmingham
+maker:
+  marks: ""
+ring_size: "6.5"
+notes: Late Georgian love knot design with small rose cut diamond

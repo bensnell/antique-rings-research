@@ -1,0 +1,28 @@
+id: edwardian-knot-0001
+category: knot
+jewelry_type: ring
+date:
+  year: 1908
+  certainty: high
+  notes: Dated based on Birmingham hallmark
+  evidence:
+    hallmark_assay_office: Birmingham
+    hallmark_date_letter: "I"
+    evidence_image: images/evidence/edwardian-knot-0001-hallmark.webp
+materials:
+  metals:
+    - metal: platinum
+    - metal: gold
+      karat: 18
+  stones: ["diamond"]
+images:
+  canonical: images/canonical/edwardian-knot-0001.webp
+  source_url: https://example.com/edwardian-knot-0001
+  credit: Mock Data
+  license: unknown
+origin:
+  region: Birmingham
+maker:
+  marks: ""
+ring_size: "7"
+notes: Edwardian platinum and diamond love knot with old European cut stones

@@ -1,0 +1,23 @@
+id: victorian-snake-0003
+category: snake
+jewelry_type: ring
+date:
+  year: 1863
+  certainty: low
+  notes: Attribution based on style, no definitive evidence
+materials:
+  metals:
+    - metal: gold
+      karat: 18
+  stones: ["ruby"]
+images:
+  canonical: images/canonical/victorian-snake-0003.webp
+  source_url: https://example.com/victorian-snake-0003
+  credit: Mock Data
+  license: unknown
+origin:
+  region: Unknown
+maker:
+  marks: ""
+ring_size: unknown
+notes: Simple serpent design with ruby eyes, possibly continental European
